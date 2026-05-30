@@ -54,8 +54,59 @@ Docker is vandaag de globale standaard voor software-infrastructuur:
 * **Lokale ontwikkeling:** Ontwikkelaar kunnen met één klik een complete database- en serveromgeving op hun laptop starten zonder iets lokaal te hoeven installeren.
 
 
-  
+***
 
+
+## 2. Installatie-instructies Docker desktop
+
+
+***
+
+### Stap 1: De installer downloaden
+
+Ga naar de officiële website van Docker via [docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop).
+
+
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/34610b24-df5b-41de-8b3c-d9bb5a4b83f4" />
+
+
+***
+
+
+### Stap 2:
+
+Open het gedownloade .exe-bestand. Volg de meldingen op het scherm.
+De installatie zal de benodigde bestanden uitpakken. Zodra de installatie succesvol is afgerond, zie je het scherm **"Installation succeeded"**.
+
+
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/5c454250-617c-41b4-8a29-27e37e1cedfe" />
+
+
+***
+
+
+### Stap 3:
+
+Start Docker desktop zelf op via de snelkoppeling op je bureablad. Bij de allereerste opstart krijg je een service agreement te zien.
+Klik op Accept om akkoord te gaan met de voorwaarde.
+
+
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/8f502533-2aca-42ed-9169-62d15f677096" />
+
+
+***
+
+
+### Stap 4:
+
+Zodra Docker desktop is opgestart, kom je terecht op het hoofdmenu. Dit is de centrale plek waar je jouw containers en images kan beheren.
+
+* **Statuscontrole:** Linksonderaan op de statusbalk zie je "Engine running" staan. Dit betekend dat de Docker-engine actief is en klaar is om commando's te ontvangen.
+
+* **Interface elementen:** In het linker zijmenu zie je opties zoals 'Containers', 'Images' en 'Volumes'.
+
+
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/f8f52e9e-b55e-4199-bf09-f78870e0831b" />
 
 
 
