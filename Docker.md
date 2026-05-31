@@ -227,6 +227,7 @@ Docker Compose is een tool die wordt gebruikt voor het definiëren en uitvoeren 
 * **Consistentie:** Het garandeert dat elke ontwikkelaar met exact dezelfde netwerkinstellingen, volumes en containerversies werkt.
 * **Isolatie:** Het creëert automatisch een afgeschermd netwerk waarin containers veilig met elkaar kunnen communiceren zonder extra configuratie.
 
+[⬆️ Terug naar boven](#docker)
 
 
 
