@@ -109,6 +109,55 @@ Zodra Docker desktop is opgestart, kom je terecht op het hoofdmenu. Dit is de ce
 <img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/f8f52e9e-b55e-4199-bf09-f78870e0831b" />
 
 
+***
+
+
+## 3. Essentiële Docker commando's
+
+
+***
+
+### Beheer van images
+
+
+| Commando | Uitleg | Belangrijke opties |
+| :--- | :---: | ---: |
+| docker pull | Downloadt een image van docker hub naar je lokale  machine. | :tag |
+| docker images | Toont een lijst van alle gedownloade images op je pc. | -a (Toont alle images) |
+| docker rmi | Verwijdert een image die je niet meer nodig hebt. | -f (Forceer verwijderen) |
+
+
+***
+
+### Beheer van containers
+
+
+| Commando's | Uitleg | Belangrijke opties |
+| :--- | :---: | ---: |
+| docker run | Maakt een nieuwe container aan. | -d (achtergrond), -p (poorten), --name (geef naam) |
+| docker ps | toont alle draaiende containers. | -a (Toont ook gestopte containers) |
+| docker stop | Zet een draaiende container uit. | N/A |
+| docker start | Start een eerder gestopte container opnieuw op.| N/A |
+| docker rm | Verwijdert een container (moet gestopt zijn). | -f (Verwijder draaiende container) |
+
+
+***
+
+### Inspectie en debugging
+
+
+| Commando's | Uitleg | Belangrijke opties |
+| :--- | :---: | ---: |
+| docker logs | Bekijk de output van een container. | -f (Volg logs live) |
+| docekr exec | Voer een commando uit in een draaiende container. | -it (Interactief, nodig voor shell) |
+
+
+***
+
+
+
+
+
 
 
 
