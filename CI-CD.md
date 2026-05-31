@@ -12,6 +12,7 @@ CI/CD staat voor Continuous Integration en Continuous Deployment. Het is een ess
 
 ***
 
+<img src="https://github.com/user-attachments/assets/eb8dbf2e-7c4d-4fe9-92d6-2b9aeea9f4bb" align="left" width="600" style="margin-right: 20px;">
 
 ### Implementatie van de pipeline
 
@@ -21,11 +22,18 @@ Er is een workflow-bestand aangemaakt (docker-publish.yml) dat automatisch start
 2. Login: Er wordt veilig ingelogd op de GitHub Container Registry.
 3. Build & Push: De Docker image wordt gebouwd en opgeslagen onder GitHub Packages.
 
-<img alt="image" src="https://github.com/user-attachments/assets/eb8dbf2e-7c4d-4fe9-92d6-2b9aeea9f4bb" />
+<br clear="left" />
+
+
+***
+
+
+
+<img src="https://github.com/user-attachments/assets/85537df6-289f-42b7-a021-6cf6a7dffedb" align="right" width="500" style="margin-left: 20px;">
 
 Na een succesvolle run is de image beschikbaar onder de 'Packages' sectie van de repository. Deze image kan nu overal worden binnengehaald voor gebruik.
 
-<img alt="image" src="https://github.com/user-attachments/assets/85537df6-289f-42b7-a021-6cf6a7dffedb" />
+<br clear="right" />
 
 
 
