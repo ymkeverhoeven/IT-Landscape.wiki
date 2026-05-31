@@ -249,7 +249,7 @@ De pagina bevat de volgende secties:
   </tr>
 </table>
 
-[⬆️ Terug naar boven](#1-inleiding-tot-wordpress)
+[Terug naar boven](#1-inleiding-tot-wordpress)
 
 
 
