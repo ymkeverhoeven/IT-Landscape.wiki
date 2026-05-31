@@ -139,6 +139,7 @@ Met deze declaratie wordt de interne directory waarin MongoDB de data opslaat (/
 * Bij een opvolgende initialisatie via docker compose up -d herkent Docker het bestaande volume en start MongoDB op met behoud van alle eerder aangemaakte databases, collecties en documenten.
 
 
+[⬆️ Terug naar boven](#de-basis-van-mogodb)
 
 
 
