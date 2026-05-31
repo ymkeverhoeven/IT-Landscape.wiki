@@ -1,4 +1,3 @@
--
 ## 1. Inleiding tot WordPress
 
 ### Wat is WordPress?
@@ -118,23 +117,28 @@ De `-d` vlag zorgt ervoor dat Docker op de achtergrond draait. Docker downloadt 
 
 
 ***
-
+<img src="https://github.com/user-attachments/assets/b6d75413-27c7-4017-a587-765c71d8144e" align="left" width="300" style="margin-right: 20px;">
 
 ### Stap 4: WordPress installeren via de browser
 
-Ga naar [http://localhost:8080](http://localhost:8080) in je browser.
 
 Je ziet nu de WordPress installatiepagina. Kies je taal, geef je site een naam, en maak een beheerdersaccount aan met een gebruikersnaam en wachtwoord.
 
+<br clear="left" />
 
 ***
 
+
+<img src="https://github.com/user-attachments/assets/0bb48ed6-775a-4675-bc34-6c395b14ffb1" align="left" width="300" style="margin-right: 20px;">
 
 ### Stap 5: Inloggen op het dashboard
 
 Ga naar [http://localhost:8080/wp-admin](http://localhost:8080/wp-admin) en log in met de gegevens die je in stap 4 hebt aangemaakt.
 
 Je bevindt je nu in het **WordPress dashboard** — de centrale plek waar je je website beheert.
+
+<br clear="left" />
+
 
 
 ***
@@ -154,10 +158,10 @@ Je data blijft bewaard in de Docker volumes. Start opnieuw op met `docker compos
 
 ### Hulpbronnen bij problemen
 
-* 📘 [Officiële WordPress documentatie](https://wordpress.org/documentation/)
-* 🐳 [WordPress op Docker Hub](https://hub.docker.com/_/wordpress)
-* 💬 [WordPress Support Forum](https://wordpress.org/support/forums/)
-* 🔧 [Docker Compose documentatie](https://docs.docker.com/compose/)
+* [Officiële WordPress documentatie](https://wordpress.org/documentation/)
+* [WordPress op Docker Hub](https://hub.docker.com/_/wordpress)
+* [WordPress Support Forum](https://wordpress.org/support/forums/)
+* [Docker Compose documentatie](https://docs.docker.com/compose/)
 
 
 ***
@@ -231,29 +235,7 @@ De pagina bevat de volgende secties:
 | **Talenkennis** | Nederlands (moedertaal), Engels (C), Frans (A1) |
 
 
-***
 
 
-### Stap 5: Pagina publiceren
-
-<img src="screenshots/stap5-publiceren.png" align="left" width="400" style="margin-right: 20px;">
-
-Klik op de blauwe **Publiceren**-knop rechtsboven in de editor.
-
-Bevestig de publicatie in het venster dat verschijnt. De pagina is nu live op je WordPress-site.
-
-<br clear="left" />
 
 
-***
-
-
-### Eindresultaat
-
-<img src="screenshots/eindresultaat.png" align="left" width="400" style="margin-right: 20px;">
-
-Hieronder zie je het eindresultaat van de afgewerkte CV pagina, zoals die verschijnt op de website.
-
-De pagina toont alle secties overzichtelijk onder elkaar, met duidelijke koppen en lijsten.
-
-<br clear="left" />
