@@ -27,7 +27,7 @@ Voor de installatie van MongoDB is er gebruikgemaakt van Docker. Hiermee kunnen 
 1.  Eerst is er een projectmap aangemaakt genaamd **MongoDB project.**
 2.  In deze map is het configuratiebestand **docker-compose.yml** aangemaakt met de volgende inhoud:
 
-
+```yaml
 version: '3.8'
 
 services:
@@ -54,12 +54,15 @@ services:
 
 volumes:
   mongo-data:
+```
 
 
 3. Vervolgens is de terminal geopend in de juiste projectmap binnen Visual Studio Code.
 4. Met het commando: **docker compose up -d**, zijn de containers gebouwd en op de achtergrond gestart.
 
-<img alt="image" src="https://github.com/user-attachments/assets/89132345-f809-48a1-9698-30d9bdb1dcf2" />
+
+<img width="1509" height="407" alt="image" src="https://github.com/user-attachments/assets/9b669189-a870-44fa-8299-8bae18693591" />
+
 
 Dit commando toont welke containers momenteel actief zijn, welke poorten ze gebruiken en hoe lang ze al draaien.
 
