@@ -175,9 +175,7 @@ Je data blijft bewaard in de Docker volumes. Start opnieuw op met `docker compos
 
 ### Stap 1: Nieuwe pagina aanmaken
 
-<img src="screenshots/stap1-nieuwe-pagina.png" align="left" width="400" style="margin-right: 20px;">
-
-Log in op het dashboard via [http://localhost:8080/wp-admin](http://localhost:8080/wp-admin).
+<img src="https://github.com/user-attachments/assets/87925821-63e0-49c3-96a0-887adab193a8" align="left" width="300" style="margin-right: 20px;">
 
 Klik in het linkermenu op **Pagina's → Nieuwe pagina toevoegen**.
 
@@ -186,18 +184,17 @@ Geef de pagina de titel: `Mijn digitale CV`.
 <br clear="left" />
 
 
+
 ***
 
 
 ### Stap 2: Thema instellen
 
-<img src="screenshots/stap2-thema.png" align="left" width="400" style="margin-right: 20px;">
 
 Ga naar **Weergave → Thema's** en kies een minimalistisch thema dat goed werkt voor een CV-pagina.
 
 Een eenvoudig, rustig thema zorgt ervoor dat de inhoud centraal staat.
 
-<br clear="left" />
 
 
 ***
@@ -205,7 +202,7 @@ Een eenvoudig, rustig thema zorgt ervoor dat de inhoud centraal staat.
 
 ### Stap 3: Inhoud invoeren via de Gutenberg editor
 
-<img src="screenshots/stap3-editor.png" align="left" width="400" style="margin-right: 20px;">
+<img src="https://github.com/user-attachments/assets/767272ab-de01-4862-a4a3-2b1be2e0437e" align="left" width="400" style="margin-right: 20px;">
 
 Gebruik de blokken-editor om de inhoud van je CV op te bouwen:
 
@@ -233,6 +230,28 @@ De pagina bevat de volgende secties:
 | **Mijn huisdieren** | Woepert, Molly & Bowie, Thomas, Waldo |
 | **Mijn familie** | Korte beschrijving van elk gezinslid |
 | **Talenkennis** | Nederlands (moedertaal), Engels (C), Frans (A1) |
+
+
+
+***
+
+
+### Mijn volledige CV
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/4a748b52-ddb5-4715-b034-adc7fc1a2c12" alt="CV 1"></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/b1a426c4-9b0d-48a3-9d48-1f70bbcca6f4" alt="CV 2"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/887c766f-bb42-480c-af6c-c3474b42f1b3" alt="CV 3"></td>
+    <td><img src="https://github.com/user-attachments/assets/189e7b56-6f30-41ab-8c97-6e23374f455d" alt="CV 4"></td>
+  </tr>
+</table>
+
+
+
+
 
 
 
