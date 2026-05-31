@@ -73,7 +73,7 @@ Ga naar de officiële website van Docker via [docker.com/products/docker-desktop
 ***
 
 
-### Stap 2:
+### Stap 2: De installatie uitvoeren
 
 Open het gedownloade .exe-bestand. Volg de meldingen op het scherm.
 De installatie zal de benodigde bestanden uitpakken. Zodra de installatie succesvol is afgerond, zie je het scherm **"Installation succeeded"**.
@@ -85,7 +85,7 @@ De installatie zal de benodigde bestanden uitpakken. Zodra de installatie succes
 ***
 
 
-### Stap 3:
+### Stap 3: Service agreement accepteren
 
 Start Docker desktop zelf op via de snelkoppeling op je bureablad. Bij de allereerste opstart krijg je een service agreement te zien.
 Klik op Accept om akkoord te gaan met de voorwaarde.
@@ -97,7 +97,7 @@ Klik op Accept om akkoord te gaan met de voorwaarde.
 ***
 
 
-### Stap 4:
+### Stap 4: Docker dashboard
 
 Zodra Docker desktop is opgestart, kom je terecht op het hoofdmenu. Dit is de centrale plek waar je jouw containers en images kan beheren.
 
