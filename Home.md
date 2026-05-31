@@ -64,40 +64,40 @@ Docker is vandaag de globale standaard voor software-infrastructuur:
 
 ### Stap 1: De installer downloaden
 
+<img src="https://github.com/user-attachments/assets/34610b24-df5b-41de-8b3c-d9bb5a4b83f4" align="left" width="400" style="margin-right: 20px;">
+
+### Stap 1: De installer downloaden
 Ga naar de officiële website van Docker via [docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop).
 
+<br clear="left" />
 
-<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/34610b24-df5b-41de-8b3c-d9bb5a4b83f4" />
-
-
-***
 
 
 ### Stap 2: De installatie uitvoeren
 
+<img src="https://github.com/user-attachments/assets/5c454250-617c-41b4-8a29-27e37e1cedfe" align="left" width="400" style="margin-right: 20px;">
+
 Open het gedownloade .exe-bestand. Volg de meldingen op het scherm.
 De installatie zal de benodigde bestanden uitpakken. Zodra de installatie succesvol is afgerond, zie je het scherm **"Installation succeeded"**.
 
-
-<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/5c454250-617c-41b4-8a29-27e37e1cedfe" />
-
-
-***
+<br clear="left" />
 
 
 ### Stap 3: Service agreement accepteren
 
+<img src="https://github.com/user-attachments/assets/d2edfd58-e4aa-4e54-9519-9b7cb748a1f2" align="left" width="400" style="margin-right: 20px;">
+
+
 Start Docker desktop zelf op via de snelkoppeling op je bureablad. Bij de allereerste opstart krijg je een service agreement te zien.
 Klik op Accept om akkoord te gaan met de voorwaarde.
 
+<br clear="left" />
 
-<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/8f502533-2aca-42ed-9169-62d15f677096" />
-
-
-***
 
 
 ### Stap 4: Docker dashboard
+
+<img src="https://github.com/user-attachments/assets/f8f52e9e-b55e-4199-bf09-f78870e0831b" align="left" width="400" style="margin-right: 20px;">
 
 Zodra Docker desktop is opgestart, kom je terecht op het hoofdmenu. Dit is de centrale plek waar je jouw containers en images kan beheren.
 
@@ -105,8 +105,7 @@ Zodra Docker desktop is opgestart, kom je terecht op het hoofdmenu. Dit is de ce
 
 * **Interface elementen:** In het linker zijmenu zie je opties zoals 'Containers', 'Images' en 'Volumes'.
 
-
-<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/f8f52e9e-b55e-4199-bf09-f78870e0831b" />
+<br clear="left" />
 
 
 ***
@@ -148,12 +147,36 @@ Zodra Docker desktop is opgestart, kom je terecht op het hoofdmenu. Dit is de ce
 
 | Commando's | Uitleg | Belangrijke opties |
 | :--- | :---: | ---: |
-| docker logs | Bekijk de output van een container. | -f (Volg logs live) |
+| docker logs | Bekijk de output van een container. | -f (Volgt logs live) |
 | docekr exec | Voer een commando uit in een draaiende container. | -it (Interactief, nodig voor shell) |
 
 
 ***
 
+
+### Voorbeelden (adhv eigen terminal)
+
+In deze sectie toon ik de essentiële Docker-commando's die gebruikt worden voor het beheren van images en containers. Alle commando's zijn uitgevoerd in de Windows PowerShell.
+
+1. Downloaden en bekijken van images
+
+<img alt="image" src="https://github.com/user-attachments/assets/e9f42647-0df8-4873-9a6d-e49981698a02" />
+
+* **docker pull [image]:** Downloadt een image van Docker Hub naar de lokale machine.
+* **docker images:** Geeft een lijst weer van alle images die momenteel lokaal zijn opgeslagen.
+
+
+
+***
+
+
+
+2. Containers opstarten en beheren
+
+<img alt="image" src="https://github.com/user-attachments/assets/a861b9ba-6dc6-43e8-82e0-cb8855a55be4" />
+
+* **docker run:** Maakt een nieuwe container aan op basis van een image en start deze direct op.
+* **docker ps:** Toont een overzicht van alle draaiende containers. 
 
 
 
