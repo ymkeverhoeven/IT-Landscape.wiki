@@ -160,24 +160,72 @@ In deze sectie toon ik de essentiële Docker-commando's die gebruikt worden voor
 
 1. Downloaden en bekijken van images
 
-<img alt="image" src="https://github.com/user-attachments/assets/e9f42647-0df8-4873-9a6d-e49981698a02" />
+<img src="https://github.com/user-attachments/assets/e9f42647-0df8-4873-9a6d-e49981698a02" align="right" width="500" style="margin-left: 20px;">
 
 * **docker pull [image]:** Downloadt een image van Docker Hub naar de lokale machine.
 * **docker images:** Geeft een lijst weer van alle images die momenteel lokaal zijn opgeslagen.
 
+<br clear="right" />
+
+
+2. Containers opstarten en beheren
+
+
+<img src="https://github.com/user-attachments/assets/a861b9ba-6dc6-43e8-82e0-cb8855a55be4" align="right" width="500" style="margin-left: 20px;">
+
+* **docker run:** Maakt een nieuwe container aan op basis van een image en start deze direct op.
+    * **-d:** Draait de container in de achtergrond.
+    * **-p 8080:80:** Koppelt de poorten.
+    * **--name:** Geeft de container een naam.
+* **docker ps:** Toont een overzicht van alle actieve containers.
+
+<br clear="right" />
+
+
+3. Opruimen van resources
+
+<img src="https://github.com/user-attachments/assets/04b0c33d-1abc-4b74-8e3f-35891dcc5965" align="right" width="500" style="margin-left: 20px;">
+ 
+* **docker stop [naam]:** Beëindigt het proces van een draaiende container.
+* **docker rm [naam]:** Verwijdert de container definitief van het systeem.
+* **docker ps -a:** Toont alle containers, inclusief de containers die getsopt zijn. Dit is handig om te controleren of de opruiming succesvol is.
+
+<br clear="right" />
 
 
 ***
 
 
+## 4. Dockerfile 
+### Wat is een Dockerfile?
 
-2. Containers opstarten en beheren
+Een **Dockerfile** is een tekstbestand zonder extensie dat een reeks opeenvolgende commando's bevat. Docker leest dit bestand en voert de stappen automatisch uit om een eigen, aangepaste **Docker image** te maken.
 
-<img alt="image" src="https://github.com/user-attachments/assets/a861b9ba-6dc6-43e8-82e0-cb8855a55be4" />
+Een groot voordeel hieraan is dat je de volledige omgeving kunt vastleggen in code. Hierdoor weet je zeker dat de applicatie bij iedereen op exact dezelfde manier wordt opgebouwd.
 
-* **docker run:** Maakt een nieuwe container aan op basis van een image en start deze direct op.
-* **docker ps:** Toont een overzicht van alle draaiende containers. 
+### Voorbeeld van een Dockerfile
 
+Hieronder staat een voorbeeld van een Dockerfile die in een Nginx-webserver is opgezet:
+
+| Commando | Uitleg | 
+| :--- | :---: | 
+| from nginx:alpine | Gebruik een bestaand basis-image. | 
+| workdir /usr/share/nginx/html | Stel de werkmap in binnen de container. | 
+| copy index.html | Kopieer lokale bestanden naar de container. | 
+| expose 80 | Geef aan op welke poortde container luistert. | 
+| CMD ["nginx", "-g", "daemon off;"] | Start de webserver op. | 
+
+
+## 5. Docker Compose
+### Wat is Docker Compose?
+
+Docker Compose is een tool die wordt gebruikt voor het definiëren en uitvoeren van applicaties die uit meerdere containers bestaan. In plaats van elke container handmatig met docker run op te starten, beschrijf je de hele infrastructuur in één YAML-bestand: docker-compose.yml.
+
+### Waarom wordt het gebruikt?
+
+* **Beheersbaarheid:** Het start complexe multi-container omgevingen op met slechts één commando, wat handmatig werk in de terminal voorkomt.
+* **Consistentie:** Het garandeert dat elke ontwikkelaar met exact dezelfde netwerkinstellingen, volumes en containerversies werkt.
+* **Isolatie:** Het creëert automatisch een afgeschermd netwerk waarin containers veilig met elkaar kunnen communiceren zonder extra configuratie.
 
 
 
