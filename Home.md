@@ -8,10 +8,13 @@ De centrale plek voor alle documentatie en handleidingen van dit project.
 
 ### Navigatie
 
-* **[CI CD](CI-CD)** 
-* **[CMS](CMS)** 
 * **[Docker](Docker)** 
+* **[CMS](CMS)** 
 * **[MongoDB](MongoDB)** 
+* **[CI CD](CI-CD)** 
+
+
+
 
 
 ***
