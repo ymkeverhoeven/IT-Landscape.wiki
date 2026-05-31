@@ -1,1 +1,1 @@
-# CI/CD pipeline en Github actions
+# De basis van CI/CD
